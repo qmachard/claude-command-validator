@@ -1,0 +1,31 @@
+{
+	"name": "claude-command-validator",
+	"version": "1.0.0",
+	"description": "Security validation hook for Claude Code — blocks dangerous bash commands before execution",
+	"type": "module",
+	"main": "src/lib/validator.ts",
+	"bin": {
+		"claude-command-validator": "src/cli.ts"
+	},
+	"scripts": {
+		"test": "bun test",
+		"cli": "bun src/cli.ts",
+		"lint": "biome check --write .",
+		"format": "biome format --write ."
+	},
+	"keywords": [
+		"claude-code",
+		"security",
+		"hook",
+		"command-validator",
+		"bash"
+	],
+	"license": "MIT",
+	"devDependencies": {
+		"@biomejs/biome": "^2.3.2",
+		"@types/bun": "latest"
+	},
+	"peerDependencies": {
+		"typescript": "^5.0.0"
+	}
+}
